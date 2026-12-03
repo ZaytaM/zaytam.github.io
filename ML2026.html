@@ -268,8 +268,8 @@
           </tr>
           <tr>
             <td>Tue, Nov 17</td>
-            <td>Architectures that work: an architecture as a constraint on the weights; convolution (shared weights, local filters) against a dense layer; residual networks x + f(x) and why the skip connection keeps deep networks trainable; architecture drawings</td>
-            <td></td>
+            <td>Architectures and equivariance: the three components of a network (input layer, body, output layer); invariance and equivariance; fully connected layers have no built-in symmetry; convolution (shared weights, local filters) is the linear map that commutes with shifts; pooling</td>
+            <td><a href="https://drive.google.com/file/d/1GsSJY4PbGp4JrtDtkbv8Ut_-O4ODNPQ2/view?usp=sharing" aria-label="Lecture 24 notes: architectures and equivariance">Notes</a></td>
             <td>&mdash;</td>
             <td>C&amp;O &sect;7.5</td>
           </tr>
@@ -289,15 +289,15 @@
           </tr>
           <tr>
             <td>Tue, Dec 1</td>
-            <td>Latent spaces and the language of tokens: the last hidden layer as learned features; PCA of the latent space; the autoencoder as nonlinear PCA; tokenization (byte-pair encoding); embeddings as vectors and cosine similarity; next-token cross-entropy as the loss</td>
-            <td></td>
+            <td>Skip connections, latent spaces, tokens, and attention: the residual block h + F(h) as one Euler step of a differential equation, and why it keeps deep networks trainable; the latent vector of a classifier and its PCA; latent spaces without labels (the autoencoder, word2vec); tokens, the embedding table, and next-token cross-entropy; a bigram model is a Markov chain; attention as a weighted average with weights computed from the tokens; the transformer block and its permutation equivariance</td>
+            <td><a href="https://drive.google.com/file/d/1VTgutG_MD_12aI1MKAbHVGjmkWlQXJdy/view?usp=sharing" aria-label="Lecture 25 notes: skip connections, latent spaces, tokens, and attention">Notes</a></td>
             <td><a href="ML2026_Final_Practice.pdf" aria-label="Final exam practice sheet (PDF)">Final practice</a> &middot; <a href="ML2026_Final_Practice_Solutions.pdf" aria-label="Final exam practice solutions (PDF)">solutions</a></td>
             <td>&mdash;</td>
           </tr>
           <tr>
             <td>Thu, Dec 3</td>
-            <td>Transformers: attention as a data-dependent weighted average of tokens (a row-stochastic matrix); the transformer block (attention, a small network, skip connections); sampling with a temperature; then review for the final: one idea (energy picks the coordinates), one theorem (spectral theorem), one algorithm (descent)</td>
-            <td></td>
+            <td>How a large language model is pretrained: tokens and byte-pair encoding; inputs and shifted targets; the embedding table and positions; word vectors (analogies, bias); the autoregressive factorization of the probability of a text and the cross-entropy loss; a bigram model trained by gradient descent; causal attention and the forward pass of a small GPT</td>
+            <td><a href="https://drive.google.com/file/d/12s8eJ1CAHLIjKDO8akoVb7mPu0CzlTyk/view?usp=sharing" aria-label="Lecture 26 notes: how a large language model is pretrained">Notes</a></td>
             <td>&mdash;</td>
             <td>&mdash;</td>
           </tr>
